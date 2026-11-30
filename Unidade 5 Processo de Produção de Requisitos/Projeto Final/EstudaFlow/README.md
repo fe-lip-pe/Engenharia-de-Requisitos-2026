@@ -5,8 +5,7 @@ Pasta que reúne o código-fonte copiado e a documentação técnica/acadêmica 
 ## Documentos
 
 - **[Planejamento de atualizações do sistema](PLANEJAMENTO_DE_ATUALIZACOES.md)** — registra o que foi identificado no protótipo atual, suas limitações e as funcionalidades previstas para as próximas atualizações.
-- **[Documentação consolidada e corrigida](DOCUMENTACAO_CORRIGIDA.md)** — versão revisada com distinção entre funcionalidades encontradas, requisitos propostos, limitações e resultados de inspeção.
-- [Relatório de validação técnica](RELATORIO_VALIDACAO.md) — resumo das verificações estáticas e dos testes que ainda precisam ser executados em navegador.
+
 
 ## Código-fonte
 
