@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="180" viewBox="0 0 640 180" role="img" aria-labelledby="title desc">
+  <title id="title">EstudaFlow</title>
+  <desc id="desc">Logotipo EstudaFlow com símbolo de raio em degradê índigo e violeta.</desc>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4f46e5"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <rect x="12" y="20" width="140" height="140" rx="32" fill="url(#g)"/>
+  <path d="M88 43 48 99h31l-7 39 46-60H87z" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="184" y="105" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="700" letter-spacing="-2" fill="#1e1b4b">EstudaFlow</text>
+  <text x="188" y="137" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="500" letter-spacing="3" fill="#64748b">ORGANIZE • ESTUDE • EVOLUA</text>
+</svg>
