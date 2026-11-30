@@ -1,45 +1,31 @@
-# EstudaFlow — Relatório de análise técnica e validação
+# EstudaFlow — Relatório de inspeção estática
 
 **Data:** 30/11/2026  
-**Escopo analisado:** arquivo `index.html` do repositório [fe-lip-pe/EstudaFlow-](https://github.com/fe-lip-pe/EstudaFlow-), branch `main`.
+**Arquivo analisado:** `index.html` do repositório [fe-lip-pe/EstudaFlow-](https://github.com/fe-lip-pe/EstudaFlow-), branch `main`.
 
-## Resultado da inspeção estática
+## Escopo e resultado
 
-- O repositório original contém somente `index.html` (120.870 bytes).
-- A aplicação é um front-end em HTML, CSS e JavaScript, com Tailwind CSS e Google Fonts carregados por CDN.
-- Não foram encontrados PHP, integração MySQL, chamadas `fetch` ou `XMLHttpRequest`.
-- A única persistência identificada é a preferência de tema claro/escuro, na chave `estudaflow_dark` do `localStorage`.
-- Tarefas, cronograma, perfil e outros dados demonstrativos são mantidos no estado JavaScript; não há persistência dessas informações comprovada no código.
-- Há interface de entrada com senha opcional, mas não há autenticação real de servidor.
-- O código inclui interações para tarefas, cronograma, Pomodoro, flashcards, perfil e alternância de tema.
-- Os dois blocos JavaScript não vazios passaram na verificação sintática estática.
-- Foram encontrados 85 atributos `id` no HTML, sem duplicações.
+A branch principal consultada contém somente `index.html`. O arquivo reúne HTML, CSS e JavaScript, carrega Tailwind CSS e Google Fonts por CDN e apresenta componentes de painel, tarefas/metas, cronograma, Pomodoro, flashcards, perfil e tema claro/escuro.
 
-## Correções necessárias na documentação
+Não foram encontrados PHP, integração MySQL, chamadas `fetch`, `XMLHttpRequest`, API ou estrutura de servidor. A única persistência identificada foi a preferência de tema no `localStorage`, chave `estudaflow_dark`. A persistência de tarefas, perfil e cronograma não foi comprovada. A tela de acesso com senha opcional não implementa autenticação de servidor.
 
-1. Não descrever PHP e MySQL como tecnologias implementadas.
-2. Não afirmar que existe cadastro/login seguro ou contas individuais autenticadas.
-3. Não afirmar que tarefas, perfil e cronograma são salvos permanentemente.
-4. Descrever Pomodoro e flashcards como recursos interativos presentes no protótipo.
-5. Atualizar diagramas de arquitetura, sequência, classes e dados para refletirem o front-end atual. Diagramas de PHP/MySQL devem ser rotulados como arquitetura planejada, se ainda forem desejados.
-6. Não declarar testes funcionais, responsividade, deploy ou disponibilidade como aprovados sem execução e evidências.
-
-## Situação dos testes
+## Verificações estáticas realizadas
 
 | Verificação | Resultado |
 |---|---|
-| Sintaxe dos blocos JavaScript | Aprovada na análise estática |
-| IDs duplicados | Nenhum encontrado |
-| PHP/MySQL/API no arquivo | Não encontrados |
-| Persistência de tema | Identificada |
-| Persistência de tarefas/perfil/cronograma | Não comprovada |
-| Testes funcionais em navegador | Pendentes |
-| Responsividade em dispositivos reais | Pendente |
-| Verificação de deploy e console do navegador | Pendente |
+| Arquivos na branch principal | Somente `index.html` |
+| Sintaxe dos dois blocos JavaScript inline não vazios | Aprovada por compilação sintática sem execução |
+| Atributos HTML `id` | 85 encontrados; nenhum duplicado |
+| PHP/MySQL/API | Não encontrados no arquivo analisado |
+| Armazenamento local | Uso de `localStorage` para preferência de tema |
+| Persistência dos dados de tarefas/perfil/cronograma | Não comprovada |
 
-**Importante:** análise estática não substitui a execução do sistema em navegador. Os testes funcionais listados na documentação permanecem pendentes.
+## Testes que não foram executados
 
-## Documentação complementar
+Não foram executados testes de interação em navegador, testes em dispositivos reais, verificação de console, compatibilidade entre navegadores, acessibilidade, desempenho, segurança de autenticação ou disponibilidade do deploy. Esses itens não podem ser marcados como aprovados com base em inspeção estática.
 
-Foi preparada uma documentação técnica consolidada em PDF e DOCX nesta conversa, com arquitetura observada, funcionalidades, diferenças em relação aos documentos anteriores, verificações estáticas, plano de testes pendentes, limitações de segurança e melhorias recomendadas.
+## Próximo documento
 
+A documentação consolidada, com os requisitos reclassificados, arquitetura observada, limites, resultados e roteiro de testes funcionais, está em [DOCUMENTACAO_CORRIGIDA.md](DOCUMENTACAO_CORRIGIDA.md).
+
+**Nota:** a inspeção estática não substitui testes funcionais em navegador.
