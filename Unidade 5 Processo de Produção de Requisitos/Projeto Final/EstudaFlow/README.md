@@ -53,7 +53,7 @@ O documento de requisitos também prevê PHP e MySQL para a futura implementaç�
 - **Protótipo publicado:** https://fe-lip-pe.github.io/EstudaFlow-/
 - **Repositório original:** https://github.com/fe-lip-pe/EstudaFlow-
 - **Formalario da comunidade:** https://docs.google.com/forms/d/e/1FAIpQLSew3swGSuLN8g94ACZXNJGIv8iqYpmIOUTy_YCi0RjwjJbCow/viewform?usp=publish-editor
-- **Planilha de Respostas:** https://docs.google.com/forms/d/e/1FAIpQLSew3swGSuLN8g94ACZXNJGIv8iqYpmIOUTy_YCi0RjwjJbCow/viewform?usp=publish-editor
+
 ## Estrutura desta pasta
 
 ```text
