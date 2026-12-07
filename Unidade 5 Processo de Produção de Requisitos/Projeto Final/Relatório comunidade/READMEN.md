@@ -6,6 +6,8 @@
 </p>
 
 ---
+- **Formalario da comunidade:** https://docs.google.com/forms/d/e/1FAIpQLSew3swGSuLN8g94ACZXNJGIv8iqYpmIOUTy_YCi0RjwjJbCow/viewform?usp=publish-editor
+---
 
 ## 🎯 Sobre a Pesquisa
 
