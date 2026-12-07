@@ -67,6 +67,21 @@ EstudaFlow/
 Esta pasta contém uma cópia do código do repositório original. Alterações feitas aqui não são sincronizadas automaticamente com o repositório original.
 
 ---
+<p align="center">
+  <img src="https://img.shields.io/badge/ChatGPT-412991?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT">
+  <img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Gemini">
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude">
+</p>
+
+### Inteligências Artificiais Utilizadas
+
+As ferramentas de inteligência artificial ChatGPT, Gemini e Claude foram utilizadas como apoio durante o desenvolvimento do projeto, auxiliando nas seguintes atividades:
+
+- **Explicações e suporte:** esclarecimento de dúvidas e auxílio na compreensão de conceitos.
+- **Documentação:** apoio na organização, elaboração e formatação da documentação do projeto.
+- **Comparação de informações:** análise e comparação de diferentes informações e soluções.
+- **Correção de português:** revisão ortográfica e gramatical dos textos.
+---
 
 <div align="center">
   <sub>EstudaFlow • Projeto acadêmico — CEUB</sub>
